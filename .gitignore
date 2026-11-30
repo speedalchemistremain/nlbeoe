@@ -1,0 +1,18 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+coverage/
+*.log
+*.tgz
+
+# tsup 在 TS 配置下生成的临时产物
+tsup.config.bundled_*.mjs
+
+# 凭据（绝不入库）
+.npmrc
+.npm_token
+
+# 编辑器/手工备份（不进仓库）
+*.bak
+*.bak_*
+_bak_*
